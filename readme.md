@@ -15,7 +15,7 @@ A modular agent-based system that processes complex user queries by breaking the
   - Supports public APIs (e.g., `wttr.in`) for real-time data without requiring an API key.
 
 - **Real-Time LLM Execution**  
-  - Uses OpenAI GPT-5 for task planning, summarization, and tool selection.
+  - Uses OpenAI GPT-4o-mini for task planning, summarization, and tool selection.
 
 ---
 

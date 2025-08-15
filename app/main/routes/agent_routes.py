@@ -3,7 +3,6 @@ from app.agents.workflow import run_workflow
 
 agent_bp = Blueprint("agent", __name__)
 
-# ---------------- NEW ENDPOINT ----------------
 @agent_bp.route("/run-agentic", methods=["POST"])
 def run_agentic():
     """
