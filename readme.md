@@ -28,6 +28,8 @@ curl --location 'http://127.0.0.1:8000/run-agentic' \
 --header 'Content-Type: application/json' \
 --data '{"user_query": "When did 2nd world war happen and which country fought in it"}'
 
+Add openai-api-key in .env file to run the api. As per security purpose, it can't be pushed on git.
+
 # Example Response
 {
   "final_state": {
